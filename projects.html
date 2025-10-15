@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects - Armaan Singh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Personal Profile</h1>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="hobbies.html" class="nav-link">Hobbies</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects">
+      <h2>My Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3 onclick="openModal('modal1')">Discussion Board Web App</h3>
+          <p>A full-stack web app built using React, Spring Boot, and MongoDB that allows users to post, like, and comment on discussions.</p>
+        </div>
+
+        <div class="project-card">
+          <h3 onclick="openModal('modal2')">Flutter Website</h3>
+          <p>A responsive website built using Flutter that demonstrates cross-platform UI design and web deployment.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal image popups -->
+  <div id="modal1" class="modal" onclick="closeModal('modal1')">
+    <img src="discussion-board.jpg" alt="Discussion Board Screenshot">
+  </div>
+
+  <div id="modal2" class="modal" onclick="closeModal('modal2')">
+    <img src="flutter-website.jpg" alt="Flutter Website Screenshot">
+  </div>
+
+  <footer>
+    <p>© 2025 Armaan Singh</p>
+  </footer>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).style.display = 'flex';
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+  </script>
+</body>
+</html>
